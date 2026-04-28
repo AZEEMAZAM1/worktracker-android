@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple clock/timer icon for the launcher foreground -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,22C36.3,22 22,36.3 22,54C22,71.7 36.3,86 54,86C71.7,86 86,71.7 86,54C86,36.3 71.7,22 54,22ZM54,80C39.6,80 28,68.4 28,54C28,39.6 39.6,28 54,28C68.4,28 80,39.6 80,54C80,68.4 68.4,80 54,80Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,34H51V57L68.4,67.2L71.4,62.2L57,54Z" />
+</vector>

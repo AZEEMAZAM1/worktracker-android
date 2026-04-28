@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark theme variant — Compose handles theming, this keeps the splash screen dark. -->
+    <style name="Theme.WorkTracker" parent="android:Theme.Material.NoActionBar" />
+</resources>

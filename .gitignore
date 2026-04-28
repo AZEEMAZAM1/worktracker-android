@@ -1,0 +1,36 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Sensitive Firebase config — NEVER commit this to version control
+app/google-services.json
+
+# APKs and bundles
+*.apk
+*.aab
+
+# Keystore files — keep out of version control
+*.jks
+*.keystore
+
+# Android Studio
+.idea/
+*.iml
+out/
+
+# Gradle caches
+.gradle/
+build/
+app/build/

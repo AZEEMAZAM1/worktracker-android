@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Seed color for Material 3 dynamic color fallback -->
+    <color name="seed">#4CAF50</color>
+    <color name="ic_launcher_background">#4CAF50</color>
+</resources>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "YOUR_PROJECT_ID",
+    "storage_bucket": "YOUR_PROJECT_ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_PROJECT_NUMBER:android:XXXXXXXXXXXXXXXX",
+        "android_client_info": {
+          "package_name": "com.azeem.worktracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
+// ============================================================
+// INSTRUCTIONS
+// ============================================================
+// This is a TEMPLATE. You must replace it with your real
+// google-services.json file downloaded from Firebase Console.
+//
+// Steps:
+// 1. Go to https://console.firebase.google.com
+// 2. Select (or create) your project
+// 3. Click the Android icon to add an Android app
+// 4. Use package name: com.azeem.worktracker
+// 5. Download google-services.json
+// 6. Copy it to this folder (app/) and rename if needed
+//    Final path should be: WorkTracker/app/google-services.json
+//
+// See README.md for full Firebase setup instructions.
+// ============================================================
